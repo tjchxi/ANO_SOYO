@@ -256,9 +256,9 @@
   <h1>SOYO: Scalable Amortized NCut Optimization<br>for Unsupervised Object Discovery</h1>
   <div class="authors">Under Review</div>
   <div class="links">
-    <a class="btn-primary" href="output.pdf" target="_blank">📄 Paper (PDF)</a>
-    <a class="btn-outline" href="#" target="_blank">💻 Code (Coming Soon)</a>
-    <a class="btn-outline" href="#" target="_blank">🤗 Model (Coming Soon)</a>
+    <a class="btn-primary" href="#" target="_blank">📄 Paper (Coming Soon)</a>
+    <a class="btn-outline" href="https://github.com/tjchxi/Amortized_NCut_Optimization_CODE" target="_blank">💻 Code</a>
+    <a class="btn-outline" href="https://huggingface.co/xichenict/SOYO_ANO_MODE" target="_blank">🤗 Model</a>
   </div>
 </header>
 
@@ -270,7 +270,7 @@
     <h2><span class="icon">📋</span> Abstract</h2>
     <div class="abstract">
       <p>
-        Unsupervised object discovery aims to localize and segment multiple objects per image without human annotations. Recent approaches transform the task into a graph partitioning problem by optimizing the fixed Normalized Cut (NCut) objective and demonstrated strong ability in modeling global structure. However, they suffer from <strong>high computational complexity</strong> and <strong>suboptimal solutions</strong> using continuous relaxation of the discrete large graph partitioning problem. To address these challenges, we propose a <strong>scalable amortized NCut optimization method</strong> that learns on multiple image crops as optimizing small graphs. We prove that the NCut objective is invariant under a Kronecker-style expansion of both the affinity matrix and the partition assignments, which establishes that optimizing NCut on a large graph is theoretically equivalent to optimization on multiple small graphs. Based on this insight, we design a light-weight neural network trained on small affinity graphs and applied to larger graphs in a <strong>zero-shot</strong> manner. Our method achieves up to <strong>37× faster</strong> optimization efficiency while outperforming state-of-the-art methods by <strong>+7.2% AP<sub>50</sub></strong> and <strong>+4.2% AR<sub>100</sub></strong> across 11 benchmarks.
+        Unsupervised object discovery aims to localize and segment multiple objects per image without human annotations. Recent approaches transform the task into a graph partitioning problem by optimizing the fixed Normalized Cut (NCut) objective and demonstrated strong ability in modeling global structure. However, they suffer from <strong>high computational complexity</strong> and <strong>suboptimal solutions</strong> using continuous relaxation of the discrete large graph partitioning problem. To address these challenges, we propose a <strong>scalable amortized NCut optimization method</strong> that learns on multiple image crops as optimizing small graphs. We prove that the NCut objective is invariant under a Kronecker-style expansion of both the affinity matrix and the partition assignments, which establishes that optimizing NCut on a large graph is theoretically equivalent to optimization on multiple small graphs. Based on this insight, we design a light-weight neural network trained on small affinity graphs and applied to larger graphs in a <strong>zero-shot</strong> manner. Our method achieves up to <strong>37× faster</strong> optimization efficiency while outperforming state-of-the-art methods by <strong>+5.8% AP<sub>50</sub></strong> and <strong>+3.9% AR<sub>100</sub></strong> across 11 benchmarks.
       </p>
     </div>
   </section>
@@ -305,7 +305,7 @@
         <div class="body">
           <h3>A Scalable Framework (SOYO) for Unsupervised Object Discovery</h3>
           <p>
-            We propose <strong>SOYO</strong> — a neural partitioning network that eliminates per-image NCut optimization entirely. Combined with a <strong>Mean Teacher</strong> refinement strategy, SOYO achieves <strong>37× faster</strong> inference and <strong>+7.2% AP<sub>50</sub></strong> improvement over state-of-the-art across 11 benchmarks, trained solely on ImageNet-1K.
+            We propose <strong>SOYO</strong> — a neural partitioning network that eliminates per-image NCut optimization entirely. Combined with a <strong>Mean Teacher</strong> refinement strategy, SOYO achieves <strong>37× faster</strong> inference and <strong>+5.8% AP<sub>50</sub></strong> improvement over state-of-the-art across 11 benchmarks, trained solely on ImageNet-1K.
           </p>
         </div>
       </div>
@@ -398,17 +398,17 @@
           <tr class="highlight">
             <td><strong>SOYO (Ours)</strong></td>
             <td>TPAMI'25</td>
-            <td><strong>30.5</strong></td><td><strong>16.9</strong></td><td><strong>17.4</strong></td>
-            <td><strong>26.8</strong></td><td><strong>12.8</strong></td><td><strong>13.7</strong></td>
-            <td><strong>29.9</strong></td><td><strong>16.5</strong></td><td><strong>17.0</strong></td>
-            <td><strong>25.9</strong></td><td><strong>12.3</strong></td><td><strong>13.3</strong></td>
+            <td><strong>30.2</strong></td><td><strong>16.8</strong></td><td><strong>17.3</strong></td>
+            <td><strong>26.8</strong></td><td><strong>12.9</strong></td><td><strong>13.8</strong></td>
+            <td><strong>29.6</strong></td><td><strong>16.5</strong></td><td><strong>16.9</strong></td>
+            <td><strong>26.0</strong></td><td><strong>12.4</strong></td><td><strong>13.4</strong></td>
           </tr>
           <tr>
             <td><em>vs. prev. SOTA</em></td><td></td>
-            <td class="metric-up">+4.6</td><td class="metric-up">+3.9</td><td class="metric-up">+3.5</td>
-            <td class="metric-up">+3.2</td><td class="metric-up">+1.7</td><td class="metric-up">+1.7</td>
-            <td class="metric-up">+4.5</td><td class="metric-up">+3.8</td><td class="metric-up">+3.4</td>
-            <td class="metric-up">+3.0</td><td class="metric-up">+1.6</td><td class="metric-up">+1.6</td>
+            <td class="metric-up">+4.3</td><td class="metric-up">+3.8</td><td class="metric-up">+3.4</td>
+            <td class="metric-up">+3.2</td><td class="metric-up">+1.8</td><td class="metric-up">+1.8</td>
+            <td class="metric-up">+4.2</td><td class="metric-up">+3.8</td><td class="metric-up">+3.3</td>
+            <td class="metric-up">+3.1</td><td class="metric-up">+1.7</td><td class="metric-up">+1.7</td>
           </tr>
         </tbody>
       </table>
@@ -433,7 +433,7 @@
             <tr><td>CutS3D</td><td>40.8</td><td>19.8</td><td>21.4</td><td>1.2</td><td>7.6</td><td>33.7</td></tr>
             <tr class="highlight">
               <td><strong>SOYO</strong></td>
-              <td><strong>44.9</strong></td><td><strong>25.9</strong></td><td><strong>26.4</strong></td><td><strong>3.9</strong></td><td><strong>12.9</strong></td><td><strong>38.3</strong></td>
+              <td><strong>43.4</strong></td><td><strong>24.7</strong></td><td><strong>25.1</strong></td><td><strong>3.68</strong></td><td><strong>12.2</strong></td><td><strong>37.8</strong></td>
             </tr>
           </tbody>
         </table>
@@ -453,7 +453,7 @@
             <tr><td>unMORE</td><td>30.3</td><td>15.0</td><td>40.1</td><td>23.6</td><td>10.6</td><td>30.2</td></tr>
             <tr class="highlight">
               <td><strong>SOYO</strong></td>
-              <td><strong>37.4</strong></td><td><strong>20.2</strong></td><td><strong>44.8</strong></td><td><strong>28.7</strong></td><td><strong>13.3</strong></td><td><strong>33.7</strong></td>
+              <td><strong>37.0</strong></td><td><strong>20.2</strong></td><td><strong>45.0</strong></td><td><strong>29.1</strong></td><td><strong>13.7</strong></td><td><strong>34.0</strong></td>
             </tr>
           </tbody>
         </table>
@@ -492,21 +492,21 @@
           <tr><td>unMORE</td><td>26.5</td><td>37.2</td><td>25.9</td><td>35.4</td><td>25.4</td><td>35.2</td><td>40.4</td><td>47.4</td><td>30.3</td><td>40.1</td><td>10.4</td><td>24.1</td></tr>
           <tr class="highlight">
             <td><strong>SOYO</strong></td>
-            <td><strong>32.8</strong></td><td><strong>41.0</strong></td>
-            <td><strong>30.5</strong></td><td><strong>39.5</strong></td>
-            <td><strong>29.9</strong></td><td><strong>39.2</strong></td>
-            <td><strong>44.9</strong></td><td><strong>52.1</strong></td>
-            <td><strong>37.4</strong></td><td><strong>44.8</strong></td>
-            <td><strong>10.5</strong></td><td><strong>25.3</strong></td>
+            <td><strong>32.3</strong></td><td><strong>41.1</strong></td>
+            <td><strong>30.2</strong></td><td><strong>39.7</strong></td>
+            <td><strong>29.6</strong></td><td><strong>39.4</strong></td>
+            <td><strong>43.4</strong></td><td><strong>52.0</strong></td>
+            <td><strong>37.0</strong></td><td><strong>45.0</strong></td>
+            <td><strong>10.7</strong></td><td><strong>25.5</strong></td>
           </tr>
           <tr>
             <td><em>vs SOTA</em></td>
-            <td class="metric-up">+6.3</td><td class="metric-up">+3.8</td>
-            <td class="metric-up">+4.6</td><td class="metric-up">+4.1</td>
-            <td class="metric-up">+4.5</td><td class="metric-up">+4.0</td>
-            <td class="metric-up">+4.5</td><td class="metric-up">+4.7</td>
-            <td class="metric-up">+5.8</td><td class="metric-up">+2.3</td>
-            <td class="metric-up">+0.1</td><td class="metric-up">+1.2</td>
+            <td class="metric-up">+5.8</td><td class="metric-up">+3.9</td>
+            <td class="metric-up">+4.3</td><td class="metric-up">+4.3</td>
+            <td class="metric-up">+4.2</td><td class="metric-up">+4.2</td>
+            <td class="metric-up">+2.6</td><td class="metric-up">+4.6</td>
+            <td class="metric-up">+5.4</td><td class="metric-up">+2.5</td>
+            <td class="metric-up">+0.3</td><td class="metric-up">+1.4</td>
           </tr>
         </tbody>
         <thead>
@@ -529,21 +529,21 @@
           <tr><td>unMORE</td><td>18.8</td><td>41.3</td><td>40.6</td><td>45.9</td><td>30.2</td><td>39.9</td><td>19.0</td><td>29.5</td><td>24.7</td><td>35.9</td><td>26.7</td><td>34.8</td></tr>
           <tr class="highlight">
             <td><strong>SOYO</strong></td>
-            <td><strong>25.3</strong></td><td><strong>45.5</strong></td>
-            <td><strong>57.7</strong></td><td><strong>52.3</strong></td>
-            <td><strong>41.9</strong></td><td><strong>45.8</strong></td>
-            <td><strong>20.2</strong></td><td><strong>31.0</strong></td>
-            <td><strong>30.1</strong></td><td><strong>39.9</strong></td>
-            <td><strong>32.9</strong></td><td><strong>35.5</strong></td>
+            <td><strong>24.5</strong></td><td><strong>45.5</strong></td>
+            <td><strong>56.3</strong></td><td><strong>52.2</strong></td>
+            <td><strong>40.6</strong></td><td><strong>45.5</strong></td>
+            <td><strong>19.7</strong></td><td><strong>31.2</strong></td>
+            <td><strong>30.3</strong></td><td><strong>40.2</strong></td>
+            <td><strong>33.2</strong></td><td><strong>35.8</strong></td>
           </tr>
           <tr>
             <td><em>vs SOTA</em></td>
-            <td class="metric-up">+4.2</td><td class="metric-up">+3.5</td>
-            <td class="metric-up">+16.4</td><td class="metric-up">+4.9</td>
-            <td class="metric-up">+9.7</td><td class="metric-up">+4.8</td>
-            <td class="metric-up">+0.6</td><td class="metric-up">+0.5</td>
-            <td class="metric-up">+5.4</td><td class="metric-up">+4.0</td>
-            <td class="metric-up">+6.2</td><td class="metric-up">+0.7</td>
+            <td class="metric-up">+3.4</td><td class="metric-up">+3.5</td>
+            <td class="metric-up">+15.0</td><td class="metric-up">+4.8</td>
+            <td class="metric-up">+8.4</td><td class="metric-up">+4.5</td>
+            <td class="metric-up">+0.1</td><td class="metric-up">+0.7</td>
+            <td class="metric-up">+5.6</td><td class="metric-up">+4.3</td>
+            <td class="metric-up">+6.5</td><td class="metric-up">+1.0</td>
           </tr>
         </tbody>
       </table>
@@ -566,7 +566,7 @@
             <tr class="highlight"><td><strong>SOYO (w/o det.)</strong></td><td><strong>7.6</strong></td><td><strong>3.7</strong></td><td><strong>8.9</strong></td><td><strong>6.4</strong></td><td><strong>2.8</strong></td><td><strong>7.5</strong></td></tr>
             <tr><td colspan="7" style="background:#f0f4f8;font-weight:600;">With object detector</td></tr>
             <tr><td>CutLER</td><td>21.9</td><td>12.3</td><td>32.7</td><td>18.9</td><td>9.7</td><td>27.1</td></tr>
-            <tr class="highlight"><td><strong>SOYO</strong></td><td><strong>29.9</strong></td><td><strong>17.0</strong></td><td><strong>39.2</strong></td><td><strong>25.9</strong></td><td><strong>13.3</strong></td><td><strong>32.3</strong></td></tr>
+            <tr class="highlight"><td><strong>SOYO</strong></td><td><strong>29.6</strong></td><td><strong>16.9</strong></td><td><strong>39.4</strong></td><td><strong>26.0</strong></td><td><strong>13.4</strong></td><td><strong>32.6</strong></td></tr>
           </tbody>
         </table>
       </div>
@@ -601,8 +601,8 @@
           <thead><tr><th>Components</th><th>UVO AP<sub>50</sub><sup>mask</sup></th><th>UVO AP<sup>mask</sup></th><th>COCO AP<sub>50</sub><sup>mask</sup></th><th>COCO AP<sup>mask</sup></th></tr></thead>
           <tbody>
             <tr><td>SOYO (pseudo-label only)</td><td>9.7</td><td>4.1</td><td>6.4</td><td>2.8</td></tr>
-            <tr><td>+ Object Detector</td><td>24.4</td><td>10.9</td><td>20.1</td><td>10.1</td></tr>
-            <tr class="highlight"><td><strong>+ Mean Teacher Refine</strong></td><td><strong>28.7</strong></td><td><strong>13.3</strong></td><td><strong>25.9</strong></td><td><strong>13.3</strong></td></tr>
+            <tr><td>+ Object Detector</td><td>24.0</td><td>10.5</td><td>19.7</td><td>9.9</td></tr>
+            <tr class="highlight"><td><strong>+ Mean Teacher Refine</strong></td><td><strong>29.1</strong></td><td><strong>13.7</strong></td><td><strong>26.0</strong></td><td><strong>13.4</strong></td></tr>
           </tbody>
         </table>
       </div>
@@ -614,7 +614,7 @@
             <tr><td>CutLER</td><td>20.7</td><td>9.0</td><td>17.7</td><td>8.8</td></tr>
             <tr><td>CutLER + MT</td><td>23.5</td><td>10.3</td><td>22.8</td><td>11.3</td></tr>
             <tr><td>SOYO</td><td>24.0</td><td>10.5</td><td>19.7</td><td>9.9</td></tr>
-            <tr class="highlight"><td><strong>SOYO + MT</strong></td><td><strong>28.7</strong></td><td><strong>13.3</strong></td><td><strong>25.9</strong></td><td><strong>13.3</strong></td></tr>
+            <tr class="highlight"><td><strong>SOYO + MT</strong></td><td><strong>29.1</strong></td><td><strong>13.7</strong></td><td><strong>26.0</strong></td><td><strong>13.4</strong></td></tr>
           </tbody>
         </table>
       </div>
